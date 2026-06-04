@@ -1,0 +1,578 @@
+[
+  {
+    "id": 1,
+    "name": "乾",
+    "fullName": "乾为天",
+    "gongName": "乾宫",
+    "guaXiang": "111111",
+    "upperGua": "乾",
+    "lowerGua": "乾"
+  },
+  {
+    "id": 2,
+    "name": "坤",
+    "fullName": "坤为地",
+    "gongName": "坤宫",
+    "guaXiang": "000000",
+    "upperGua": "坤",
+    "lowerGua": "坤"
+  },
+  {
+    "id": 3,
+    "name": "屯",
+    "fullName": "水雷屯",
+    "gongName": "坎宫",
+    "guaXiang": "100010",
+    "upperGua": "坎",
+    "lowerGua": "震"
+  },
+  {
+    "id": 4,
+    "name": "蒙",
+    "fullName": "山水蒙",
+    "gongName": "离宫",
+    "guaXiang": "010001",
+    "upperGua": "艮",
+    "lowerGua": "坎"
+  },
+  {
+    "id": 5,
+    "name": "需",
+    "fullName": "水天需",
+    "gongName": "坤宫",
+    "guaXiang": "111010",
+    "upperGua": "坎",
+    "lowerGua": "乾"
+  },
+  {
+    "id": 6,
+    "name": "讼",
+    "fullName": "天水讼",
+    "gongName": "离宫",
+    "guaXiang": "010111",
+    "upperGua": "乾",
+    "lowerGua": "坎"
+  },
+  {
+    "id": 7,
+    "name": "师",
+    "fullName": "地水师",
+    "gongName": "坎宫",
+    "guaXiang": "010000",
+    "upperGua": "坤",
+    "lowerGua": "坎"
+  },
+  {
+    "id": 8,
+    "name": "比",
+    "fullName": "水地比",
+    "gongName": "坤宫",
+    "guaXiang": "000010",
+    "upperGua": "坎",
+    "lowerGua": "坤"
+  },
+  {
+    "id": 9,
+    "name": "小畜",
+    "fullName": "风天小畜",
+    "gongName": "巽宫",
+    "guaXiang": "111011",
+    "upperGua": "巽",
+    "lowerGua": "乾"
+  },
+  {
+    "id": 10,
+    "name": "履",
+    "fullName": "天泽履",
+    "gongName": "艮宫",
+    "guaXiang": "110111",
+    "upperGua": "乾",
+    "lowerGua": "兑"
+  },
+  {
+    "id": 11,
+    "name": "泰",
+    "fullName": "地天泰",
+    "gongName": "坤宫",
+    "guaXiang": "111000",
+    "upperGua": "坤",
+    "lowerGua": "乾"
+  },
+  {
+    "id": 12,
+    "name": "否",
+    "fullName": "天地否",
+    "gongName": "乾宫",
+    "guaXiang": "000111",
+    "upperGua": "乾",
+    "lowerGua": "坤"
+  },
+  {
+    "id": 13,
+    "name": "同人",
+    "fullName": "天火同人",
+    "gongName": "离宫",
+    "guaXiang": "101111",
+    "upperGua": "乾",
+    "lowerGua": "离"
+  },
+  {
+    "id": 14,
+    "name": "大有",
+    "fullName": "火天大有",
+    "gongName": "乾宫",
+    "guaXiang": "111101",
+    "upperGua": "离",
+    "lowerGua": "乾"
+  },
+  {
+    "id": 15,
+    "name": "谦",
+    "fullName": "地山谦",
+    "gongName": "兑宫",
+    "guaXiang": "001000",
+    "upperGua": "坤",
+    "lowerGua": "艮"
+  },
+  {
+    "id": 16,
+    "name": "豫",
+    "fullName": "雷地豫",
+    "gongName": "震宫",
+    "guaXiang": "000100",
+    "upperGua": "震",
+    "lowerGua": "坤"
+  },
+  {
+    "id": 17,
+    "name": "随",
+    "fullName": "泽雷随",
+    "gongName": "震宫",
+    "guaXiang": "100110",
+    "upperGua": "兑",
+    "lowerGua": "震"
+  },
+  {
+    "id": 18,
+    "name": "蛊",
+    "fullName": "山风蛊",
+    "gongName": "巽宫",
+    "guaXiang": "011001",
+    "upperGua": "艮",
+    "lowerGua": "巽"
+  },
+  {
+    "id": 19,
+    "name": "临",
+    "fullName": "地泽临",
+    "gongName": "坤宫",
+    "guaXiang": "110000",
+    "upperGua": "坤",
+    "lowerGua": "兑"
+  },
+  {
+    "id": 20,
+    "name": "观",
+    "fullName": "风地观",
+    "gongName": "乾宫",
+    "guaXiang": "000011",
+    "upperGua": "巽",
+    "lowerGua": "坤"
+  },
+  {
+    "id": 21,
+    "name": "噬嗑",
+    "fullName": "火雷噬嗑",
+    "gongName": "巽宫",
+    "guaXiang": "100101",
+    "upperGua": "离",
+    "lowerGua": "震"
+  },
+  {
+    "id": 22,
+    "name": "贲",
+    "fullName": "山火贲",
+    "gongName": "艮宫",
+    "guaXiang": "101001",
+    "upperGua": "艮",
+    "lowerGua": "离"
+  },
+  {
+    "id": 23,
+    "name": "剥",
+    "fullName": "山地剥",
+    "gongName": "乾宫",
+    "guaXiang": "000001",
+    "upperGua": "艮",
+    "lowerGua": "坤"
+  },
+  {
+    "id": 24,
+    "name": "复",
+    "fullName": "地雷复",
+    "gongName": "坤宫",
+    "guaXiang": "100000",
+    "upperGua": "坤",
+    "lowerGua": "震"
+  },
+  {
+    "id": 25,
+    "name": "无妄",
+    "fullName": "天雷无妄",
+    "gongName": "巽宫",
+    "guaXiang": "100111",
+    "upperGua": "乾",
+    "lowerGua": "震"
+  },
+  {
+    "id": 26,
+    "name": "大畜",
+    "fullName": "山天大畜",
+    "gongName": "艮宫",
+    "guaXiang": "111001",
+    "upperGua": "艮",
+    "lowerGua": "乾"
+  },
+  {
+    "id": 27,
+    "name": "颐",
+    "fullName": "山雷颐",
+    "gongName": "巽宫",
+    "guaXiang": "100001",
+    "upperGua": "艮",
+    "lowerGua": "震"
+  },
+  {
+    "id": 28,
+    "name": "大过",
+    "fullName": "泽风大过",
+    "gongName": "震宫",
+    "guaXiang": "011110",
+    "upperGua": "兑",
+    "lowerGua": "巽"
+  },
+  {
+    "id": 29,
+    "name": "坎",
+    "fullName": "坎为水",
+    "gongName": "坎宫",
+    "guaXiang": "010010",
+    "upperGua": "坎",
+    "lowerGua": "坎"
+  },
+  {
+    "id": 30,
+    "name": "离",
+    "fullName": "离为火",
+    "gongName": "离宫",
+    "guaXiang": "101101",
+    "upperGua": "离",
+    "lowerGua": "离"
+  },
+  {
+    "id": 31,
+    "name": "咸",
+    "fullName": "泽山咸",
+    "gongName": "兑宫",
+    "guaXiang": "001110",
+    "upperGua": "兑",
+    "lowerGua": "艮"
+  },
+  {
+    "id": 32,
+    "name": "恒",
+    "fullName": "雷风恒",
+    "gongName": "震宫",
+    "guaXiang": "011100",
+    "upperGua": "震",
+    "lowerGua": "巽"
+  },
+  {
+    "id": 33,
+    "name": "遁",
+    "fullName": "天山遁",
+    "gongName": "乾宫",
+    "guaXiang": "001111",
+    "upperGua": "乾",
+    "lowerGua": "艮"
+  },
+  {
+    "id": 34,
+    "name": "大壮",
+    "fullName": "雷天大壮",
+    "gongName": "坤宫",
+    "guaXiang": "111100",
+    "upperGua": "震",
+    "lowerGua": "乾"
+  },
+  {
+    "id": 35,
+    "name": "晋",
+    "fullName": "火地晋",
+    "gongName": "乾宫",
+    "guaXiang": "000101",
+    "upperGua": "离",
+    "lowerGua": "坤"
+  },
+  {
+    "id": 36,
+    "name": "明夷",
+    "fullName": "地火明夷",
+    "gongName": "坎宫",
+    "guaXiang": "101000",
+    "upperGua": "坤",
+    "lowerGua": "离"
+  },
+  {
+    "id": 37,
+    "name": "家人",
+    "fullName": "风火家人",
+    "gongName": "巽宫",
+    "guaXiang": "101011",
+    "upperGua": "巽",
+    "lowerGua": "离"
+  },
+  {
+    "id": 38,
+    "name": "睽",
+    "fullName": "火泽睽",
+    "gongName": "艮宫",
+    "guaXiang": "110101",
+    "upperGua": "离",
+    "lowerGua": "兑"
+  },
+  {
+    "id": 39,
+    "name": "蹇",
+    "fullName": "水山蹇",
+    "gongName": "兑宫",
+    "guaXiang": "001010",
+    "upperGua": "坎",
+    "lowerGua": "艮"
+  },
+  {
+    "id": 40,
+    "name": "解",
+    "fullName": "雷水解",
+    "gongName": "震宫",
+    "guaXiang": "010100",
+    "upperGua": "震",
+    "lowerGua": "坎"
+  },
+  {
+    "id": 41,
+    "name": "损",
+    "fullName": "山泽损",
+    "gongName": "艮宫",
+    "guaXiang": "110001",
+    "upperGua": "艮",
+    "lowerGua": "兑"
+  },
+  {
+    "id": 42,
+    "name": "益",
+    "fullName": "风雷益",
+    "gongName": "巽宫",
+    "guaXiang": "100011",
+    "upperGua": "巽",
+    "lowerGua": "震"
+  },
+  {
+    "id": 43,
+    "name": "夬",
+    "fullName": "泽天夬",
+    "gongName": "坤宫",
+    "guaXiang": "111110",
+    "upperGua": "兑",
+    "lowerGua": "乾"
+  },
+  {
+    "id": 44,
+    "name": "姤",
+    "fullName": "天风姤",
+    "gongName": "乾宫",
+    "guaXiang": "011111",
+    "upperGua": "乾",
+    "lowerGua": "巽"
+  },
+  {
+    "id": 45,
+    "name": "萃",
+    "fullName": "泽地萃",
+    "gongName": "兑宫",
+    "guaXiang": "000110",
+    "upperGua": "兑",
+    "lowerGua": "坤"
+  },
+  {
+    "id": 46,
+    "name": "升",
+    "fullName": "地风升",
+    "gongName": "震宫",
+    "guaXiang": "011000",
+    "upperGua": "坤",
+    "lowerGua": "巽"
+  },
+  {
+    "id": 47,
+    "name": "困",
+    "fullName": "泽水困",
+    "gongName": "兑宫",
+    "guaXiang": "010110",
+    "upperGua": "兑",
+    "lowerGua": "坎"
+  },
+  {
+    "id": 48,
+    "name": "井",
+    "fullName": "水风井",
+    "gongName": "震宫",
+    "guaXiang": "011010",
+    "upperGua": "坎",
+    "lowerGua": "巽"
+  },
+  {
+    "id": 49,
+    "name": "革",
+    "fullName": "泽火革",
+    "gongName": "坎宫",
+    "guaXiang": "101110",
+    "upperGua": "兑",
+    "lowerGua": "离"
+  },
+  {
+    "id": 50,
+    "name": "鼎",
+    "fullName": "火风鼎",
+    "gongName": "离宫",
+    "guaXiang": "011101",
+    "upperGua": "离",
+    "lowerGua": "巽"
+  },
+  {
+    "id": 51,
+    "name": "震",
+    "fullName": "震为雷",
+    "gongName": "震宫",
+    "guaXiang": "100100",
+    "upperGua": "震",
+    "lowerGua": "震"
+  },
+  {
+    "id": 52,
+    "name": "艮",
+    "fullName": "艮为山",
+    "gongName": "艮宫",
+    "guaXiang": "001001",
+    "upperGua": "艮",
+    "lowerGua": "艮"
+  },
+  {
+    "id": 53,
+    "name": "渐",
+    "fullName": "风山渐",
+    "gongName": "艮宫",
+    "guaXiang": "001011",
+    "upperGua": "巽",
+    "lowerGua": "艮"
+  },
+  {
+    "id": 54,
+    "name": "归妹",
+    "fullName": "雷泽归妹",
+    "gongName": "兑宫",
+    "guaXiang": "110100",
+    "upperGua": "震",
+    "lowerGua": "兑"
+  },
+  {
+    "id": 55,
+    "name": "丰",
+    "fullName": "雷火丰",
+    "gongName": "坎宫",
+    "guaXiang": "101100",
+    "upperGua": "震",
+    "lowerGua": "离"
+  },
+  {
+    "id": 56,
+    "name": "旅",
+    "fullName": "火山旅",
+    "gongName": "离宫",
+    "guaXiang": "001101",
+    "upperGua": "离",
+    "lowerGua": "艮"
+  },
+  {
+    "id": 57,
+    "name": "巽",
+    "fullName": "巽为风",
+    "gongName": "巽宫",
+    "guaXiang": "011011",
+    "upperGua": "巽",
+    "lowerGua": "巽"
+  },
+  {
+    "id": 58,
+    "name": "兑",
+    "fullName": "兑为泽",
+    "gongName": "兑宫",
+    "guaXiang": "110110",
+    "upperGua": "兑",
+    "lowerGua": "兑"
+  },
+  {
+    "id": 59,
+    "name": "涣",
+    "fullName": "风水涣",
+    "gongName": "离宫",
+    "guaXiang": "010011",
+    "upperGua": "巽",
+    "lowerGua": "坎"
+  },
+  {
+    "id": 60,
+    "name": "节",
+    "fullName": "水泽节",
+    "gongName": "坎宫",
+    "guaXiang": "110010",
+    "upperGua": "坎",
+    "lowerGua": "兑"
+  },
+  {
+    "id": 61,
+    "name": "中孚",
+    "fullName": "风泽中孚",
+    "gongName": "艮宫",
+    "guaXiang": "110011",
+    "upperGua": "巽",
+    "lowerGua": "兑"
+  },
+  {
+    "id": 62,
+    "name": "小过",
+    "fullName": "雷山小过",
+    "gongName": "兑宫",
+    "guaXiang": "001100",
+    "upperGua": "震",
+    "lowerGua": "艮"
+  },
+  {
+    "id": 63,
+    "name": "既济",
+    "fullName": "水火既济",
+    "gongName": "坎宫",
+    "guaXiang": "101010",
+    "upperGua": "坎",
+    "lowerGua": "离"
+  },
+  {
+    "id": 64,
+    "name": "未济",
+    "fullName": "火水未济",
+    "gongName": "离宫",
+    "guaXiang": "010101",
+    "upperGua": "离",
+    "lowerGua": "坎"
+  }
+]

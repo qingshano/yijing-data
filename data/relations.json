@@ -1,0 +1,386 @@
+[
+  {
+    "id": 1,
+    "huGua": 1,
+    "cuoGua": 2,
+    "zongGua": 1
+  },
+  {
+    "id": 2,
+    "huGua": 2,
+    "cuoGua": 1,
+    "zongGua": 2
+  },
+  {
+    "id": 3,
+    "huGua": 23,
+    "cuoGua": 50,
+    "zongGua": 4
+  },
+  {
+    "id": 4,
+    "huGua": 24,
+    "cuoGua": 49,
+    "zongGua": 3
+  },
+  {
+    "id": 5,
+    "huGua": 38,
+    "cuoGua": 35,
+    "zongGua": 6
+  },
+  {
+    "id": 6,
+    "huGua": 37,
+    "cuoGua": 36,
+    "zongGua": 5
+  },
+  {
+    "id": 7,
+    "huGua": 24,
+    "cuoGua": 13,
+    "zongGua": 8
+  },
+  {
+    "id": 8,
+    "huGua": 23,
+    "cuoGua": 14,
+    "zongGua": 7
+  },
+  {
+    "id": 9,
+    "huGua": 38,
+    "cuoGua": 16,
+    "zongGua": 10
+  },
+  {
+    "id": 10,
+    "huGua": 37,
+    "cuoGua": 15,
+    "zongGua": 9
+  },
+  {
+    "id": 11,
+    "huGua": 54,
+    "cuoGua": 12,
+    "zongGua": 12
+  },
+  {
+    "id": 12,
+    "huGua": 53,
+    "cuoGua": 11,
+    "zongGua": 11
+  },
+  {
+    "id": 13,
+    "huGua": 44,
+    "cuoGua": 7,
+    "zongGua": 14
+  },
+  {
+    "id": 14,
+    "huGua": 43,
+    "cuoGua": 8,
+    "zongGua": 13
+  },
+  {
+    "id": 15,
+    "huGua": 40,
+    "cuoGua": 10,
+    "zongGua": 16
+  },
+  {
+    "id": 16,
+    "huGua": 39,
+    "cuoGua": 9,
+    "zongGua": 15
+  },
+  {
+    "id": 17,
+    "huGua": 53,
+    "cuoGua": 18,
+    "zongGua": 18
+  },
+  {
+    "id": 18,
+    "huGua": 54,
+    "cuoGua": 17,
+    "zongGua": 17
+  },
+  {
+    "id": 19,
+    "huGua": 24,
+    "cuoGua": 33,
+    "zongGua": 20
+  },
+  {
+    "id": 20,
+    "huGua": 23,
+    "cuoGua": 34,
+    "zongGua": 19
+  },
+  {
+    "id": 21,
+    "huGua": 39,
+    "cuoGua": 48,
+    "zongGua": 22
+  },
+  {
+    "id": 22,
+    "huGua": 40,
+    "cuoGua": 47,
+    "zongGua": 21
+  },
+  {
+    "id": 23,
+    "huGua": 2,
+    "cuoGua": 43,
+    "zongGua": 24
+  },
+  {
+    "id": 24,
+    "huGua": 2,
+    "cuoGua": 44,
+    "zongGua": 23
+  },
+  {
+    "id": 25,
+    "huGua": 53,
+    "cuoGua": 46,
+    "zongGua": 26
+  },
+  {
+    "id": 26,
+    "huGua": 54,
+    "cuoGua": 45,
+    "zongGua": 25
+  },
+  {
+    "id": 27,
+    "huGua": 2,
+    "cuoGua": 28,
+    "zongGua": 27
+  },
+  {
+    "id": 28,
+    "huGua": 1,
+    "cuoGua": 27,
+    "zongGua": 28
+  },
+  {
+    "id": 29,
+    "huGua": 27,
+    "cuoGua": 30,
+    "zongGua": 29
+  },
+  {
+    "id": 30,
+    "huGua": 28,
+    "cuoGua": 29,
+    "zongGua": 30
+  },
+  {
+    "id": 31,
+    "huGua": 44,
+    "cuoGua": 41,
+    "zongGua": 32
+  },
+  {
+    "id": 32,
+    "huGua": 43,
+    "cuoGua": 42,
+    "zongGua": 31
+  },
+  {
+    "id": 33,
+    "huGua": 44,
+    "cuoGua": 19,
+    "zongGua": 34
+  },
+  {
+    "id": 34,
+    "huGua": 43,
+    "cuoGua": 20,
+    "zongGua": 33
+  },
+  {
+    "id": 35,
+    "huGua": 39,
+    "cuoGua": 5,
+    "zongGua": 36
+  },
+  {
+    "id": 36,
+    "huGua": 40,
+    "cuoGua": 6,
+    "zongGua": 35
+  },
+  {
+    "id": 37,
+    "huGua": 64,
+    "cuoGua": 40,
+    "zongGua": 38
+  },
+  {
+    "id": 38,
+    "huGua": 63,
+    "cuoGua": 39,
+    "zongGua": 37
+  },
+  {
+    "id": 39,
+    "huGua": 64,
+    "cuoGua": 38,
+    "zongGua": 40
+  },
+  {
+    "id": 40,
+    "huGua": 63,
+    "cuoGua": 37,
+    "zongGua": 39
+  },
+  {
+    "id": 41,
+    "huGua": 24,
+    "cuoGua": 31,
+    "zongGua": 42
+  },
+  {
+    "id": 42,
+    "huGua": 23,
+    "cuoGua": 32,
+    "zongGua": 41
+  },
+  {
+    "id": 43,
+    "huGua": 1,
+    "cuoGua": 23,
+    "zongGua": 44
+  },
+  {
+    "id": 44,
+    "huGua": 1,
+    "cuoGua": 24,
+    "zongGua": 43
+  },
+  {
+    "id": 45,
+    "huGua": 53,
+    "cuoGua": 26,
+    "zongGua": 46
+  },
+  {
+    "id": 46,
+    "huGua": 54,
+    "cuoGua": 25,
+    "zongGua": 45
+  },
+  {
+    "id": 47,
+    "huGua": 37,
+    "cuoGua": 22,
+    "zongGua": 48
+  },
+  {
+    "id": 48,
+    "huGua": 38,
+    "cuoGua": 21,
+    "zongGua": 47
+  },
+  {
+    "id": 49,
+    "huGua": 44,
+    "cuoGua": 4,
+    "zongGua": 50
+  },
+  {
+    "id": 50,
+    "huGua": 43,
+    "cuoGua": 3,
+    "zongGua": 49
+  },
+  {
+    "id": 51,
+    "huGua": 39,
+    "cuoGua": 57,
+    "zongGua": 52
+  },
+  {
+    "id": 52,
+    "huGua": 40,
+    "cuoGua": 58,
+    "zongGua": 51
+  },
+  {
+    "id": 53,
+    "huGua": 64,
+    "cuoGua": 54,
+    "zongGua": 54
+  },
+  {
+    "id": 54,
+    "huGua": 63,
+    "cuoGua": 53,
+    "zongGua": 53
+  },
+  {
+    "id": 55,
+    "huGua": 28,
+    "cuoGua": 59,
+    "zongGua": 56
+  },
+  {
+    "id": 56,
+    "huGua": 28,
+    "cuoGua": 60,
+    "zongGua": 55
+  },
+  {
+    "id": 57,
+    "huGua": 38,
+    "cuoGua": 51,
+    "zongGua": 58
+  },
+  {
+    "id": 58,
+    "huGua": 37,
+    "cuoGua": 52,
+    "zongGua": 57
+  },
+  {
+    "id": 59,
+    "huGua": 27,
+    "cuoGua": 55,
+    "zongGua": 60
+  },
+  {
+    "id": 60,
+    "huGua": 27,
+    "cuoGua": 56,
+    "zongGua": 59
+  },
+  {
+    "id": 61,
+    "huGua": 27,
+    "cuoGua": 62,
+    "zongGua": 61
+  },
+  {
+    "id": 62,
+    "huGua": 28,
+    "cuoGua": 61,
+    "zongGua": 62
+  },
+  {
+    "id": 63,
+    "huGua": 64,
+    "cuoGua": 64,
+    "zongGua": 64
+  },
+  {
+    "id": 64,
+    "huGua": 63,
+    "cuoGua": 63,
+    "zongGua": 63
+  }
+]

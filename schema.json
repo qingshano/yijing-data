@@ -1,0 +1,107 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "YijingHexagram",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 64,
+      "description": "卦序 ID (1-64)"
+    },
+    "name": {
+      "type": "string",
+      "maxLength": 1,
+      "description": "单字卦名"
+    },
+    "fullName": {
+      "type": "string",
+      "description": "卦全名，如 '乾为天'"
+    },
+    "gongName": {
+      "type": "string",
+      "description": "所属八宫名称"
+    },
+    "guaXiang": {
+      "type": "string",
+      "pattern": "^[01]{6}$",
+      "description": "六位阴阳爻二进制字符串 (0为阴，1为阳，自下而上)"
+    },
+    "upperGua": {
+      "type": "string",
+      "maxLength": 1,
+      "description": "上卦 (外卦)"
+    },
+    "lowerGua": {
+      "type": "string",
+      "maxLength": 1,
+      "description": "下卦 (内卦)"
+    },
+    "guaCi": {
+      "type": "string",
+      "description": "卦辞"
+    },
+    "tuanZhuan": {
+      "type": "string",
+      "description": "彖传"
+    },
+    "xiangZhuan": {
+      "type": "string",
+      "description": "大象传"
+    },
+    "yaoCi": {
+      "type": "array",
+      "minItems": 6,
+      "maxItems": 6,
+      "description": "自下而上的六爻爻辞列表",
+      "items": {
+        "type": "object",
+        "properties": {
+          "position": {
+            "type": "string",
+            "description": "爻位名称，例如 '初九', '六二'"
+          },
+          "content": {
+            "type": "string",
+            "description": "爻辞与小象传合文本"
+          }
+        },
+        "required": ["position", "content"]
+      }
+    },
+    "huGua": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 64,
+      "description": "对应互卦的 ID"
+    },
+    "cuoGua": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 64,
+      "description": "对应错卦的 ID"
+    },
+    "zongGua": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 64,
+      "description": "对应综卦的 ID"
+    }
+  },
+  "required": [
+    "id",
+    "name",
+    "fullName",
+    "gongName",
+    "guaXiang",
+    "upperGua",
+    "lowerGua",
+    "guaCi",
+    "tuanZhuan",
+    "xiangZhuan",
+    "yaoCi",
+    "huGua",
+    "cuoGua",
+    "zongGua"
+  ]
+}
